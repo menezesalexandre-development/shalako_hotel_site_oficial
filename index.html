@@ -3,88 +3,74 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="style.css" rel="stylesheet">
-        <link href="mobile.css" rel="stylesheet">
+        <link href="./css/style.css" rel="stylesheet">
         <link rel="shortcut icon" href="icone/shalako_hotel_azul.png" type="image/x-icon">
         <title>Shalako Hotel</title>
-
     </head>
     <body>
         <!--CABEÇALHO-->
-        <header id="cabecalho">
-            <script src="script.js"></script>          
+        <header class="cabecalho" id="cabecalho">
+            <script src="js/cabecalho.js"></script>          
         </header>
         <!--CABEÇALHO - FIM-->
 
         <!--PRINCIPAL-->
-        <div id="banner">
-            <br><br>
+        <section class="banner">
             <h1>EM CONQUISTA, HOSPEDE-SE BEM!</h1>
             <p>Desde 1985, o Shalako Hotel é referência em Vitória da Conquista e em todo o sudoeste baiano. Curta a experiência e sinta o conforto de se hospedar em um dos hotéis mais tradicionais de Vitória da Conquista.</p>
-        </div>
+        </section>
        
-        <main id="principal">
-            <section id="apresentacao">
-                <div id="sobre_nos">
-                        <h2>SOBRE NÓS</h2>
-                        <p style="margin-bottom: 15px;">Com elevado rítmo de desenvolvimento, Vitória da Conquista cativa cada vez mais eventos e negócios. A terra do frio também é lembrada por sua gente bonita e hospitaleira.</p>
-                        <p style="margin-bottom: 15px;">Com mais de 40 anos de história, o Shalako Hotel encanta seu visitante com a hospitalidade e o atendimento personalizado de alta qualidade.</p>
-                        <p style="margin-bottom: 50px;">Sinta o conforto de hospedar-se em um dos hotéis mais tradicionais de Vitória da Conquista.</p>
-                        <a href="sobrenos.html" id="about-btn" target="_blank">SAIBA MAIS</a>
+        <section class="apresentacao" id="section_apresentacao">
+            <div class="apresentacao_sobre_nos">
+                    <h2>SOBRE NÓS</h2>
+                    <p>Com elevado rítmo de desenvolvimento, Vitória da Conquista cativa cada vez mais eventos e negócios. A terra do frio também é lembrada por sua gente bonita e hospitaleira.</p>
+                    <p>Com mais de 40 anos de história, o Shalako Hotel encanta seu visitante com a hospitalidade e o atendimento personalizado de alta qualidade.</p>
+                    <p>Sinta o conforto de hospedar-se em um dos hotéis mais tradicionais de Vitória da Conquista.</p>
+                    <button><a href="sobrenos.html" target="_blank">SAIBA MAIS</a></button>
+            </div>
+            <div class="apresentacao_img">
+                <img src="img/Screenshot_4.png" alt="Frente do Shalako Hotel - Vitória da Conquista-BA">
+            </div>
+        </section>
+        
+        <section class="quartos" id="section_quartos">
+            <div class="quartos" id="div_quartos">
+                <h1>NOSSOS <span>QUARTOS</span></h1>
+                <p>Nossos quartos foram projetados com o seu conforto em mente. Cada um deles oferece um ambiente confortável e agradável para você durante a sua estadia. Todos os quartos estão equipados com frigobar, para manter suas bebidas e lanches à mão, uma televisão para entretenimento e ar-condicionado para garantir o clima perfeito em qualquer estação do ano. Esperamos que você aproveite sua estadia conosco e se sinta em casa no Shalako Hotel.</p>
+            </div>
+            <div id="sobrequartos">
+                <div class="quarto" id="standard_casal">
+                    <img src="quartos/standard_casal.png" alt="Quarto - Standard Casal">
+                    <h3>Standard Casal</h3>
+                    <p>Desfrute do conforto em nosso quarto Standard Casal, com uma cama de casal espaçosa. Ideal para casais, este quarto oferece sossego e relaxamento.</p>
                 </div>
-                
-                <div id="img_frente">
-                    <img src="img/Screenshot_4.png" alt="Frente do Shalako Hotel - Vitória da Conquista-BA">
+                <div class="quarto" id="standard_duplo">
+                    <img src="quartos/standard_duplo.png" alt="Quarto - Standard Duplo">
+                    <h3>Standard Duplo</h3>
+                    <p>Com duas confortáveis camas de solteiro, você terá a flexibilidade necessária para aproveitar ao máximo sua estadia.</p>
                 </div>
-            </section>
-            
-            <section class="quartos" id="section_quartos">
-                <div class="quartos" id="div_quartos">
-                    <h1>NOSSOS <span>QUARTOS</span></h1>
-                    <p>Nossos quartos foram projetados com o seu conforto em mente. Cada um deles oferece um ambiente confortável e agradável para você durante a sua estadia. Todos os quartos estão equipados com frigobar, para manter suas bebidas e lanches à mão, uma televisão para entretenimento e ar-condicionado para garantir o clima perfeito em qualquer estação do ano. Esperamos que você aproveite sua estadia conosco e se sinta em casa no Shalako Hotel.</p>
+                <div class="quarto" id="standard_triplo">
+                    <img src="quartos/standard_triplo.png" alt="Quarto - Standard Triplo">
+                    <h3>Standard Triplo</h3>
+                    <p>Três camas de solteiro confortáveis. Ideal para famílias ou amigos, esses quartos proporcionam espaço suficiente para todos se sentirem à vontade.</p>
                 </div>
-                <div id="sobrequartos">
-                    <div class="quartos" id="standard_casal">
-                        <img src="quartos/standard_casal.png" alt="Quarto - Standard Casal">
-                        <h3>Standard Casal</h3>
-                        <p>Desfrute do conforto em nosso quarto Standard Casal, com uma cama de casal espaçosa. Ideal para casais, este quarto oferece sossego e relaxamento.</p>
-                    </div>
-                    <div class="quartos" id="standard_duplo">
-                        <img src="quartos/standard_duplo.png" alt="Quarto - Standard Duplo">
-                        <h3>Standard Duplo</h3>
-                        <p>Com duas confortáveis camas de solteiro, você terá a flexibilidade necessária para aproveitar ao máximo sua estadia.</p>
-                    </div>
-                    <div class="quartos" id="standard_triplo">
-                        <img src="quartos/standard_triplo.png" alt="Quarto - Standard Triplo">
-                        <h3>Standard Triplo</h3>
-                        <p>Três camas de solteiro confortáveis. Ideal para famílias ou amigos, esses quartos proporcionam espaço suficiente para todos se sentirem à vontade.</p>
-                    </div>
-                    <div class="quartos" id="suite">
-                        <img src="quartos/suite.png" alt="Quarto - Suíte">
-                        <h3>Suíte</h3>
-                        <p>Nossa Suíte é uma perfeita para quem quer espaço e conforto. Com um espaço de dois quartos, cama de casal, poltrona e um sofá aconchegante, você terá uma área ampla para desfrutar de uma estadia excepcional.</p>
-                    </div>
+                <div class="quarto" id="suite">
+                    <img src="quartos/suite.png" alt="Quarto - Suíte">
+                    <h3>Suíte</h3>
+                    <p>Nossa Suíte é uma perfeita para quem quer espaço e conforto. Com um espaço de dois quartos, cama de casal, poltrona e um sofá aconchegante, você terá uma área ampla para desfrutar de uma estadia excepcional.</p>
                 </div>
-            </section>
-        </main>
-       
+            </div>
+        </section>
+
+        <section class="reserva" id="section_reserva">
+            <h1>FAZER RESERVA</h1>
+            <iframe src="https://book.omnibees.com/hotel/9890?version=4" width="1200" height="500"></iframe>
+        </section>  
         <!--PRINCIPAL - FIM-->
         <hr>
         <!--RODAPÉ-->
-        <footer id="rodape">
-            <div id="title">
-                <a href="index.html"><img src="icone/shalako_hotel_horizontal_png_transparente.png" alt="Shalako Hotel Logo"></a>
-            </div>
-
-            <div id="endereco">
-                <p>Rua Siqueira Campos, 90 - Centro<br>Vitória da Conquista - BA, 45000-455</p>
-            </div>
-                
-            <div id="social_media">
-                <a href="https://pt-br.facebook.com/shalako.com.br/" id="social-btn"><img src="img/facebook-55.png" width="30px" alt="Facebook"></a>
-                <a href="https://www.instagram.com/shalakohotel/" id="social-btn"><img src="img/instagram-55.png" width="30px" alt="Instagram"></a>
-                <a href="https://api.whatsapp.com/send?phone=5577991685071" id="social-btn"><img src="img/whatsapp-55.png" width="30px" alt="WhatsApp"></a>
-            </div>
+        <footer class="rodape" id="rodape">
+            <script src="js/rodape.js"></script>
         </footer>
         <!--FIM - RODAPÉ-->
     </body>
