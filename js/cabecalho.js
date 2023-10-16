@@ -3,7 +3,7 @@ const cabecalho = `<div id="title">
 <a href="index.html"><img src="icone/shalako_hotel_horizontal_png_transparente.png" alt="Shalako Hotel Logo"></a>
 </div>
 
-<div id=redirects>
+<div id="redirects">
 <ul>
     <a href="sobrenos.html" id="head-btn" target="_blank"><li>SOBRE O HOTEL</li></a>
     <a href="https://book.omnibees.com/hotel/9890?version=4" id="head-btn" target="_blank"><li>FAZER RESERVA</li></a>

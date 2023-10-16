@@ -33,16 +33,11 @@ h2 {
     font-weight: bolder;
     text-shadow: 4px 4px 8px #000;
 }
-h3 {
-    text-align: center;
-    font-size: 1.5em;
-}
 hr {
     margin: 0 auto;
 }
 p {
     text-align: center;
-    margin: 0.5em auto;
 }
 
 /*CABEÇALHO*/
@@ -104,6 +99,9 @@ p {
     text-align: center;
     margin: 0.3em auto;
 }
+.apresentacao_sobre_nos p {
+    margin: 0.8em;
+}
 .apresentacao_sobre_nos button {
     color: #000000;
     background-color: #ffffff;
@@ -151,6 +149,11 @@ p {
 .quarto img {
     border-radius: 1em;
 }
+.quarto h3 {
+    font-size: 1.5em;
+    text-align: center;
+    text-transform: uppercase;
+}
 /*FIM - QUARTOS*/
 
 /*RESERVA*/
@@ -175,6 +178,7 @@ p {
     display: flex;
     flex-direction: column;
     font-weight: 600;
+    padding: 1em;
 }
 #copyright {
     margin: 0 auto;
