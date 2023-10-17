@@ -3,15 +3,14 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="style.css" rel="stylesheet">
-        <link href="mobile.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
         <link rel="shortcut icon" href="icone/shalako_hotel_azul.png" type="image/x-icon">
         <title>Shalako Hotel</title>
     </head>
     <body>
         <!--CABEÇALHO-->
-        <header id="cabecalho">
-            <script src="script.js"></script>
+        <header class="cabecalho" id="cabecalho">
+            <script src="js/cabecalho.js"></script>          
         </header>
         <!--CABEÇALHO - FIM-->
 
@@ -19,24 +18,24 @@
 
         <!--PRINCIPAL-->
         <main id="principal">
-            <section class="sobre_section" id="sobre_section2">
-                <div class="sobre_nos_2" id="sobre_texto2">
+            <section class="sobre_nos" id="sobre_nos1">
+                <div class="sobre_nos_texto" id="sobre_nos_texto1">
                     <h2>HOSPEDE-SE NO <span>SHALAKO HOTEL!</span></h2>
                     <p>Com elevado rítmo de desenvolvimento, Vitória da Conquista cativa cada vez mais eventos e negócios. A terra do frio também é lembrada por sua gente bonita e hospitaleira.</p>
                     <p>Com mais de 40 anos de história, o Shalako Hotel encanta seu visitante com a hospitalidade e o atendimento personalizado de alta qualidade.</p><p>
                     Sinta o conforto de hospedar-se em um dos hotéis mais tradicionais de Vitória da Conquista.</p>
                 </div>
-                <div id="conquista_img">
+                <div class="sobre_nos_img" id="sobre_nos_img1">
                     <img src="img/v-conquista_panoramica2.jpg" alt="Panorâmica - Vitória da Conquista">
                 </div>
             </section>
 
-            <section class="sobre_section" id="sobre_section3">
-                <div id="slides">
+            <section class="sobre_nos" id="sobre_nos2">
+                <div class="sobre_nos_img" id="sobre_nos_img2">
                     <script src="slideshow.js"></script>
                     <img name="slide" width="600" height="400" alt="Slider">
                 </div>
-                <div id="texto2">
+                <div class="sobre_nos_texto" id="sobre_nos_texto2">
                     <h2>SOBRE O <span>HOTEL</span></h2>
                     <p>O Shalako Hotel oferece acomodações com piscina ao ar livre, estacionamento privativo gratuito, academia, restaurante, serviço de quarto, recepção 24 horas e Wi-Fi gratuito em todas as áreas.</p>
                     <p>O hotel conta com recepção 24 horas. Além disso, os hóspedes podem aproveitar a piscina e o bar, o que faz desse hotel uma opção popular entre as pessoas que visitam Vitória da Conquista. Para hóspedes com carro, há estacionamento grátis.</p>
@@ -44,46 +43,33 @@
                 </div>
             </section>
 
-            <section class="sobre_section" id="sobre_section4">
-                <div id="local-e-contato">
+            <section class="localizacao_contato">
+                <div id="local_e_contato">
                     <div id="local">
                         <h2>NOSSA <span>LOCALIZAÇÃO</span></h2>
                         <p>Rua Siqueira Campos, 90 - Centro<br>Vitória da Conquista - BA, 45000-455</p>
                     </div>
-                    <div id="contato">
+                    <div id="nossos_contatos">
                         <h2>NOSSOS <span>CONTATOS</span></h2>
-                        <div id="contacts">
-                            <ul style="list-style-type: none;">
-                                <li>TELEFONE: <img src="contatos/tel_30x30.png" style="width: 16px; height: 13px;"> (77) 3424-4049</li>
-                                <li>WHATSAPP: <img src="contatos/zap_v2.png" style="width: 18px; height: 14px;"> (77) 99168-5071</li>
-                                <li>EMAIL: <img src="contatos/email_v2.png" style="width: 18px; height: 12px;"> shalako@shalako.com.br</li>
-                            </ul>
+                        <div id="contatos">
+                            <p>TELEFONE:<br>(77) 3424-4049</p>
+                            <p>WHATSAPP:<br>(77) 99168-5071</p>
+                            <p>EMAIL:<br>shalako@shalako.com.br</p>
                         </div>
                     </div>
                 </div>
                 <div id="mapa">
                     <iframe id="mapa_pc" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3856.510913547113!2d-40.84005349020644!3d-14.85268270041128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7463af83308d9dd%3A0xfa0bb4cb15422292!2sShalako%20Hotel!5e0!3m2!1spt-BR!2sbr!4v1691693543084!5m2!1spt-BR!2sbr" width="650" height="510" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    <iframe id="mapa_mobile" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3856.510913547113!2d-40.84005349020644!3d-14.85268270041128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7463af83308d9dd%3A0xfa0bb4cb15422292!2sShalako%20Hotel!5e0!3m2!1spt-BR!2sbr!4v1691693543084!5m2!1spt-BR!2sbr" width="390" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </section>
         </main>
         <!--PRINCIPAL - FIM-->
-        <hr>
-        <!--RODAPÉ-->
-        <footer id="rodape">
-            <div id="title">
-                <a href="index.html"><img src="icone/shalako_hotel_horizontal_png_transparente.png" alt="Shalako Hotel Logo"></a>
-            </div>
 
-            <div id="endereco">
-                <p>Rua Siqueira Campos, 90 - Centro<br>Vitória da Conquista - BA, 45000-455</p>
-            </div>
-                
-            <div id="social_media">
-                <a href="https://pt-br.facebook.com/shalako.com.br/" id="social-btn"><img src="img/facebook-55.png" width="30px" alt="Facebook"></a>
-                <a href="https://www.instagram.com/shalakohotel/" id="social-btn"><img src="img/instagram-55.png" width="30px" alt="Instagram"></a>
-                <a href="https://api.whatsapp.com/send?phone=5577991685071" id="social-btn"><img src="img/whatsapp-55.png" width="30px" alt="WhatsApp"></a>
-            </div>
+        <hr>
+
+        <!--RODAPÉ-->
+        <footer class="rodape" id="rodape">
+            <script src="js/rodape.js"></script>
         </footer>
         <!--FIM - RODAPÉ-->
     </body>

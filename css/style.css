@@ -36,8 +36,20 @@ h2 {
 hr {
     margin: 0 auto;
 }
+i {
+    color: white;
+    font-size: 2em;
+}
+iframe {
+    margin: 0 auto;
+    border: none;
+    border-radius: 1em;
+}
 p {
     text-align: center;
+}
+section {
+    max-width: 1280px;
 }
 
 /*CABEÇALHO*/
@@ -80,26 +92,25 @@ p {
 /*FIM - BANNER*/
 
 /*APRESENTAÇÃO*/
-.apresentacao {
+.apresentacao, .sobre_nos, .localizacao_contato {
     margin: 0 auto;
     padding: 3em;
-    max-width: 1280px;
     display: flex;
     flex-direction: row;
     justify-content: center;
 }
-.apresentacao_sobre_nos {
+.apresentacao_sobre_nos, .sobre_nos_texto, #local_e_contato {
     margin: 0 auto;
     padding: 3em;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-.apresentacao_sobre_nos h2 {
+.apresentacao_sobre_nos, .sobre_nos_texto h2 {
     text-align: center;
     margin: 0.3em auto;
 }
-.apresentacao_sobre_nos p {
+.apresentacao_sobre_nos, .sobre_nos_texto p {
     margin: 0.8em;
 }
 .apresentacao_sobre_nos button {
@@ -119,11 +130,11 @@ p {
     font-size: 1.1em;
     text-decoration: none;
 }
-.apresentacao_img {
+.apresentacao_img, .sobre_nos_img {
     margin: 0 auto;
     max-height: 10em;
 }
-.apresentacao_img img {
+.apresentacao_img img, .sobre_nos_img img {
     border-radius: 1em;
 } 
 /*FIM - APRESENTAÇAÕ*/
@@ -165,11 +176,6 @@ p {
     flex-direction: column;
     justify-content: center;
 }
-.reserva iframe {
-    margin: 0 auto;
-    border: none;
-    border-radius: 1em;
-}
 /*FIM - RESERVA*/
 
 /*RODAPÉ*/
@@ -202,3 +208,20 @@ p {
     margin: 0.7em;
 }
 /*FIM - RODAPÉ*/
+
+/*LOCAL E CONTATO*/
+#local_e_contato h2 {
+    margin: 0 auto;
+}
+#local, #nossos_contatos {
+    padding: 1em;
+}
+#contatos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#contatos p {
+    margin: 0.2em auto;
+}
+/*FIM - LOCAL E CONTATO*/

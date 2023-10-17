@@ -5,7 +5,7 @@ const rodape = `<div id="copyright">
 </div>
 <div class="rodape2">
 <div id="contatos">
-    <p><i class='bx bxs-envelope' style='color:#ffffff'></i> shalako@shalako.com.br<br><i class='bx bxs-phone' style='color:#ffffff'></i>(77)3424-4049</p>
+    <p>shalako@shalako.com.br<br>(77)3424-4049</p>
 </div>
 
 <div id="endereco">
