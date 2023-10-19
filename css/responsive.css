@@ -81,10 +81,6 @@
     h2 {
         font-size: 1.2em;
     }
-    iframe {
-        width: 10em;
-        height: 10em;
-    }
     p {
         font-size: 0.6em;
     }
@@ -102,9 +98,9 @@
     .apresentacao_sobre_nos button a {
         font-size: 0.6em;
     }
-    .apresentacao_img img, .sobre_nos_img img {
-        width: 12.9em;
-    } 
+    .apresentacao_img {
+        margin: 0.5em;
+    }
     .quarto h3 {
         font-size: 0.8em;
     }
@@ -113,5 +109,116 @@
     }
     .quarto p {
         font-size: 0.55em;
+    }
+    .reserva {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.2em;
+    }
+    section {
+        max-width: 480px;
+    }
+    ul {
+        padding-left: 0em;
+    }
+    li {
+        font-size: 0.8em;
+    }
+    .cabecalho {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;   
+    }
+    #social_media {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    #social_media img {
+        width: 1.5em;
+    }
+    .apresentacao_sobre_nos {
+        background-image: url(../img/Screenshot_4.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-x: right;
+        border-radius: 1em;
+    }
+    .apresentacao_sobre_nos p {
+        font-weight: normal;
+        text-shadow: 1px 1px 1px #000;
+    }
+    .apresentacao_img {
+        display: none;
+    }
+    #sobrequartos {
+        display: flex;
+        flex-direction: column;
+    }
+    #subquartos1, #subquartos2 {
+        display: flex;
+        flex-direction: row;
+        margin: 0.2em;
+    }
+    .quarto {
+        max-width: 10em;
+    }
+    .quarto img {
+        width: 8em;
+    }
+    .rodape {
+        display: flex;
+        flex-direction: column;
+    }
+    #copyright {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    h1 {
+        font-size: 1.1em;
+    }
+    section {
+        max-width: 375px;
+    }
+    .quarto img {
+        width: 7em;
+    }
+    .rodape2 {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    h1 {
+        font-size: 1.1em;
+    }
+    section {
+        max-width: 360px;
+    }
+    .quarto img {
+        width: 6.5em;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    h1 {
+        font-size: 0.9em;
+    }
+    section {
+        max-width: 320px;
+    }
+    .quarto img {
+        width: 5em;
+    }
+    .quarto p {
+        font-size: 0.5em;
     }
 }

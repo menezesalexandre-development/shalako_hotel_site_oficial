@@ -131,7 +131,16 @@ section {
     font-size: 1.1em;
     text-decoration: none;
 }
-.apresentacao_img, .sobre_nos_img {
+.apresentacao_img {
+    background-image: url(../img/Screenshot_4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-x: right;
+    width: 100%;
+    margin: 2em;
+    border-radius: 1em;
+}
+.sobre_nos_img {
     margin: 0 auto;
     padding: 3em;
 }
@@ -145,6 +154,10 @@ section {
     margin: 0 auto;
     padding: 1em;
     max-width: 1280px;
+}
+#subquartos1, #subquartos2 {
+    display: flex;
+    flex-direction: row;
 }
 #sobrequartos {
     margin: auto;
