@@ -1,0 +1,117 @@
+@media screen and (max-width: 1280px) {
+    section {
+        max-width: 1280px;
+    }
+    #sobrequartos {
+        max-width: 1280px;
+    }
+    .quarto h3 {
+        font-size: 1em;
+    }
+    .quarto img {
+        width: 15em;
+    }
+    .quarto p {
+        font-size: 0.8em;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    h2 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 0.8em;
+    }
+    section {
+        max-width: 1024px;
+    }
+    .apresentacao_img img, .sobre_nos_img img {
+        width: 28em;
+    } 
+    .quarto img {
+        width: 12em;
+    }
+    iframe {
+        width: 40em;
+        height: 20em;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    h1 {
+        font-size: 1.8em;
+        margin: 0;
+    }
+    h2 {
+        font-size: 1.5em;
+    }
+    section {
+        max-width: 769px;
+    }
+    .apresentacao_sobre_nos, .sobre_nos_texto, #local_e_contato {
+        margin: 0;
+        padding: 1em;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .apresentacao_sobre_nos, .sobre_nos_texto p {
+        margin: auto 3em;
+        font-size: 0.9em;
+    }
+    .apresentacao_img, .sobre_nos_img {
+        padding: 1em;
+    }
+    .apresentacao_img img, .sobre_nos_img img {
+        width: 18em;
+    } 
+    .quarto img {
+        width: 8em;
+    }
+    .quarto p {
+        font-size: 0.7em;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    h1 {
+        font-size: 1.5em;
+    }
+    h2 {
+        font-size: 1.2em;
+    }
+    iframe {
+        width: 10em;
+        height: 10em;
+    }
+    p {
+        font-size: 0.6em;
+    }
+    section {
+        max-width: 576px;
+    }
+    .apresentacao_sobre_nos p {
+        margin: 0.2em;
+    }
+    .apresentacao_sobre_nos button {
+        padding: 0.2em;
+        border-radius: 1em;
+        margin: 0.8em auto;
+    }
+    .apresentacao_sobre_nos button a {
+        font-size: 0.6em;
+    }
+    .apresentacao_img img, .sobre_nos_img img {
+        width: 12.9em;
+    } 
+    .quarto h3 {
+        font-size: 0.8em;
+    }
+    .quarto img {
+        width: 5em;
+    }
+    .quarto p {
+        font-size: 0.55em;
+    }
+}
