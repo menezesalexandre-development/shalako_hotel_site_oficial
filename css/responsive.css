@@ -210,11 +210,8 @@
         display: flex;
         flex-direction: column;
     }
-    #nossos_contatos h2 {
-        font-size: 1em;
-    }
-    #mapa iframe {
-        width: 15em;
+    .localizacao_contato {
+        display: none;
     }
 }
 
