@@ -32,9 +32,14 @@
     .quarto img {
         width: 12em;
     }
-    iframe {
+    .reserva iframe {
         width: 40em;
         height: 20em;
+    }
+    #mapa iframe {
+        width: 30em;
+        height: 25em;
+        margin: 1em;
     }
 }
 
@@ -71,6 +76,30 @@
     }
     .quarto p {
         font-size: 0.7em;
+    }
+    #sobre_nos_texto1 {
+        background-image: url(../img/v-conquista_panoramica2.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-y: bottom;
+        border-radius: 1em;
+        font-weight: normal;
+        text-shadow: 1px 1px 1px #000;
+    }
+    #sobre_nos_texto2 {
+        background-image: url(../img/shalako_hotel_entrada.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position-y: center;
+        border-radius: 1em;
+        font-weight: normal;
+        text-shadow: 1px 1px 1px #000;
+    }
+    .sobre_nos_img {
+        display: none;
+    }
+    #mapa iframe {
+        width: 25em;
     }
 }
 
@@ -112,6 +141,9 @@
     }
     .reserva {
         display: none;
+    }
+    #mapa iframe {
+        width: 20em;
     }
 }
 
@@ -177,6 +209,12 @@
     #copyright {
         display: flex;
         flex-direction: column;
+    }
+    #nossos_contatos h2 {
+        font-size: 1em;
+    }
+    #mapa iframe {
+        width: 15em;
     }
 }
 
