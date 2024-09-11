@@ -7,6 +7,7 @@ const cabecalho = `<div id="title">
 <ul>
     <a href="sobrenos.html" id="head-btn" target="_blank"><li>SOBRE O HOTEL</li></a>
     <a href="https://book.omnibees.com/hotel/9890?version=4" id="head-btn" target="_blank"><li>FAZER RESERVA</li></a>
+    <a href="https://api.whatsapp.com/send?phone=5577991685071" id="head-btn" target="_blank"><li>ENTRAR EM CONTATO</li></a>
 </ul>
 </div>
 

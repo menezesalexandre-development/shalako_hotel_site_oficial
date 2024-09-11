@@ -1,7 +1,7 @@
 //RODAPÉ:
 const rodape = `<div id="copyright">
 <a href="index.html"><img src="icone/shalako_hotel_horizontal_png_transparente.png" alt="Shalako Hotel Logo"></a>
-<p>© 2023 Hotel Shalako<br>Todos os direitos reservados.</p>
+<p>© 2023 Shalako Hotel<br>Todos os direitos reservados.</p>
 </div>
 <div class="rodape2">
 <div id="contatos">
